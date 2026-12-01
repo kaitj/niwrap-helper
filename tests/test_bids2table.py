@@ -7,7 +7,7 @@ from typing import TYPE_CHECKING, Any
 from unittest.mock import MagicMock, patch
 
 import polars as pl
-import polars.type_aliases as pl_types
+import polars._typing as pl_types
 import pytest
 
 if TYPE_CHECKING:
